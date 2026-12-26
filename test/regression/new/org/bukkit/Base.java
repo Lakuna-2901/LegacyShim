@@ -1,0 +1,1 @@
+package org.bukkit; public class Base { public Object extra(int v){return null;} public void tick(double v){} public Object val(){return null;} public double getDamage(){return 2.5;} public boolean has(String id){return false;} }

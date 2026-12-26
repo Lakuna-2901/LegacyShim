@@ -1,0 +1,1 @@
+package org.bukkit; public final class Bukkit { public static Server getServer(){return null;} public static org.bukkit.entity.Player[] getOnlinePlayers(){return null;} public static void vanished(){} }

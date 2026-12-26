@@ -1,0 +1,1 @@
+package org.bukkit.craftbukkit.legacy; public class CraftEvil { public static org.bukkit.Material getMaterial(int id){ return id==1?org.bukkit.Material.LEGACY_STONE:id==264?org.bukkit.Material.DIAMOND:null; } }

@@ -1,0 +1,7 @@
+# Rules apply only when the old name does NOT exist on the server.
+# class    old/internal/Name new/internal/Name
+# field    owner oldName newName
+# material owner methodName descriptor      (leading int = numeric material id)
+# Files: plugins/LegacyShim/rules/*.rules (converter plugin) or rules=FILE|DIR (javaagent)
+# Example:
+# field org/bukkit/Sound ANVIL_LAND BLOCK_ANVIL_LAND

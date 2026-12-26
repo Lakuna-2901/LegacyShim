@@ -1,0 +1,1 @@
+package org.bukkit.configuration.file; public class YamlConfiguration { public static YamlConfiguration loadConfiguration(java.io.InputStream in){return null;} public static YamlConfiguration loadOther(java.io.InputStream in){return null;} }

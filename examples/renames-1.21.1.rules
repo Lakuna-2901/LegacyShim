@@ -1,0 +1,18 @@
+# 1.12以前の名前 -> Paper 1.21.1。実在の旧プラグインの診断で見つかったものだけ。
+# 改名(同じもの)
+field org/bukkit/Sound GHAST_SCREAM ENTITY_GHAST_SCREAM
+field org/bukkit/Sound FIREWORK_LARGE_BLAST2 ENTITY_FIREWORK_ROCKET_LARGE_BLAST_FAR
+field org/bukkit/Statistic DIVE_ONE_CM WALK_UNDER_WATER_ONE_CM
+field org/bukkit/entity/Villager$Profession PRIEST CLERIC
+field org/bukkit/block/Biome BEACHES BEACH
+field org/bukkit/block/Biome ICE_PLAINS SNOWY_PLAINS
+field org/bukkit/block/Biome ICE_PLAINS_SPIKES ICE_SPIKES
+field org/bukkit/block/Biome COLD_TAIGA SNOWY_TAIGA
+# 1.18で廃止され、近いバイオームに統合されたもの(区別はなくなります)
+field org/bukkit/block/Biome ICE_MOUNTAINS SNOWY_PLAINS
+field org/bukkit/block/Biome COLD_TAIGA_HILLS SNOWY_TAIGA
+field org/bukkit/block/Biome COLD_TAIGA_MOUNTAINS SNOWY_TAIGA
+field org/bukkit/block/Biome TAIGA_HILLS TAIGA
+field org/bukkit/block/Biome TAIGA_MOUNTAINS TAIGA
+field org/bukkit/block/Biome DESERT_HILLS DESERT
+field org/bukkit/block/Biome JUNGLE_HILLS JUNGLE

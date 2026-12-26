@@ -1,0 +1,11 @@
+name: LegacyShim
+version: "0.3.5"
+main: legacyshim.plugin.LegacyShimPlugin
+api-version: "1.21"
+commands:
+  legacyshim:
+    description: Scan or convert old plugin jars
+    permission: legacyshim.admin
+permissions:
+  legacyshim.admin:
+    default: op

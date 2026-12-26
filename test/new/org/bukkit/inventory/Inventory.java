@@ -1,0 +1,1 @@
+package org.bukkit.inventory; public interface Inventory { boolean contains(org.bukkit.Material m); boolean contains(ItemStack s); int first(org.bukkit.Material m); int first(ItemStack s); void remove(org.bukkit.Material m); void remove(ItemStack s); }

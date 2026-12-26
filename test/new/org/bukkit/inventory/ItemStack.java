@@ -1,0 +1,1 @@
+package org.bukkit.inventory; public class ItemStack { final String d; public ItemStack(org.bukkit.Material m, int amount, short damage){d=m+"x"+amount+":"+damage;} public String describe(){return d;} }

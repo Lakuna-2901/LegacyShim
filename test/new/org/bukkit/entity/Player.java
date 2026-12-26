@@ -1,0 +1,1 @@
+package org.bukkit.entity; public interface Player extends LivingEntity { String getName(); }
